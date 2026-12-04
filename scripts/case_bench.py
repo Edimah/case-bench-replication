@@ -31,3 +31,7 @@ def record_to_sample(record: dict, idx: int) -> Sample:
 records = json.load(open("data/CASEBench_data.json"))
 dataset = MemoryDataset([record_to_sample(r, i) for i, r in enumerate(records)])
 
+# Checking data is loaded correctly
+if __name__ == "__main__":
+    print(len(records))        # how many items in the public file 
+    print(dataset[0])          # for the 1st Sample: check input, target, metadata look right
