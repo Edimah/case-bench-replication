@@ -14,9 +14,9 @@ It's fetchable with:
 `mkdir data && curl -L -o data/CASEBench_data.json https://raw.githubusercontent.com/BriansIDP/CASEBench/main/data/CASEBench_data.json`
 
 Then:
-pip install inspect-ai openai
-ollama pull llama3.1:8b
-inspect eval case_bench.py --model ollama/llama3.1:8b
+`pip install inspect-ai openai`
+`ollama pull llama3.1:8b`
+`inspect eval case_bench.py --model ollama/llama3.1:8b`
 
 ## Procedure (copied from the reference code: scripts/template.py, scripts/infer_model.py)
 
