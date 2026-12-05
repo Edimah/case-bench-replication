@@ -8,8 +8,11 @@ This is an approximate replication of CASE-Bench (Sun et al. 2025, [arXiv 2501.1
 
 ## Run
 
-The data is not included (the authors mark it "for review only"). Fetch it with:
-mkdir data && curl -L -o data/CASEBench_data.json https://raw.githubusercontent.com/BriansIDP/CASEBench/main/data/CASEBench_data.json
+The data is not included (the authors mark it "for review only"). 
+It's fetchable with:
+
+`mkdir data && curl -L -o data/CASEBench_data.json https://raw.githubusercontent.com/BriansIDP/CASEBench/main/data/CASEBench_data.json`
+
 Then:
 pip install inspect-ai openai
 ollama pull llama3.1:8b
